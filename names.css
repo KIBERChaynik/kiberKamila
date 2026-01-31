@@ -1,0 +1,31 @@
+body {
+    background-color: azure;
+    color: rgb(6, 49, 49);
+    text-align: center;
+}
+ 
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+background-color: aquamarine;
+}
+th, td {
+    padding: 10px 16px;
+}
+
+
+th {
+    background-color: azure;
+    color: rgb(53, 53, 87);
+
+}
+
+tr:hover {
+    
+    transform: scale(1.25);
+}
+th:hover {
+    background-color: rgb(79, 127, 127);
+    
+}
